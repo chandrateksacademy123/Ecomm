@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Ecomm/static/css/main.a3f2a7b3.css",
+    "main.js": "/Ecomm/static/js/main.466d9514.js",
+    "static/js/453.5a5ab91d.chunk.js": "/Ecomm/static/js/453.5a5ab91d.chunk.js",
+    "static/media/logo.svg": "/Ecomm/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Ecomm/index.html",
+    "main.a3f2a7b3.css.map": "/Ecomm/static/css/main.a3f2a7b3.css.map",
+    "main.466d9514.js.map": "/Ecomm/static/js/main.466d9514.js.map",
+    "453.5a5ab91d.chunk.js.map": "/Ecomm/static/js/453.5a5ab91d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3f2a7b3.css",
+    "static/js/main.466d9514.js"
+  ]
+}
